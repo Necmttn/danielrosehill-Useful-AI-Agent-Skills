@@ -444,6 +444,14 @@ Observes the user, learns their workflows, and teaches agents (OpenClaw, Claude 
 
 ---
 
+#### [ax-extract-workflow](https://github.com/Necmttn/ax/tree/main/skills/ax-extract-workflow)
+
+![Stars](https://img.shields.io/github/stars/Necmttn/ax?style=social) ![Last commit](https://img.shields.io/github/last-commit/Necmttn/ax)
+
+Reconstructs workflows behind shipped artifacts from local ax sessions, commits, skills, and tool traces.
+
+---
+
 #### [MemOS](https://github.com/MemTensor/MemOS)
 
 ![Stars](https://img.shields.io/github/stars/MemTensor/MemOS?style=social) ![Last commit](https://img.shields.io/github/last-commit/MemTensor/MemOS)
